@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(255, 0, 170);
+    background-color: rgb(250, 127, 12);
     color: white;
     font-family: "Chakra Petch", sans-serif;
     margin: 0px;
@@ -14,14 +14,14 @@ p{
 }
 
 header {
-    border-bottom: solid 2px rgba(255, 0, 119, 0.644);
+    border-bottom: solid 2px rgba(255, 123, 0, 0.788);
     padding: 20px;
     font-size: 32px;
-    color: rgba(255, 0, 179, 0.459);
+    color: rgba(255, 136, 0, 0.747);
 }
 
 .chamada {
-    background: rgba(255, 0, 140, 0.281);
+    background: rgba(255, 115, 0, 0.301);
     padding-bottom: 80px;
     padding-top: 80px;
     display: flex;
